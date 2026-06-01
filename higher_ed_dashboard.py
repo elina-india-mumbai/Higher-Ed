@@ -38,6 +38,7 @@ HE_RECIPIENT_TYPES = [
     "minority_serving_institution_of_higher_education",
     "school_of_forestry",
     "veterinary_college",
+    "higher_education"
 ]
 
 # 2023 Census estimates – per-capita normalisation (keys are 2-letter codes).
